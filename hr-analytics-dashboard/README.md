@@ -114,7 +114,3 @@ These are associations in a single snapshot, not causes. Salary, age and job rol
 ## Tools
 
 Power BI Desktop (Power Query, DAX, report design), Excel
-
-## Author
-
-Spondon Sarker, [GitHub](https://github.com/Spondon094)
