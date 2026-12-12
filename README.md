@@ -33,8 +33,3 @@ Each project sits in its own folder with its own README, the Power BI file, the 
 2. Download or clone this repository.
 3. Open the `.pbix` file inside the project folder.
 4. If Power BI asks for the data source location, point it to the Excel file in that project's `data/` folder.
-
-## Author
-
-Spondon Sarker
-GitHub: [Spondon094](https://github.com/Spondon094)
